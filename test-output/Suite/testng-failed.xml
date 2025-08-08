@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="test.testcomponents.testcases.TC02_AddNewAdmin">
+        <methods>
+          <include name="newAdminTest"/>
+          <include name="pageLaunch"/>
+          <include name="pageClose"/>
+        </methods>
+      </class> <!-- test.testcomponents.testcases.TC02_AddNewAdmin -->
+      <class name="test.testcomponents.testcases.TC01_AdminLogin">
+        <methods>
+          <include name="adminLoginTest"/>
+          <include name="pageLaunch"/>
+          <include name="pageClose"/>
+        </methods>
+      </class> <!-- test.testcomponents.testcases.TC01_AdminLogin -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
